@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Knowledge Base | Pacific Property Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-white border-b border-slate-200 shadow-sm fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 bg-teal-600 rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl" style="font-variation-settings:'FILL' 1;">apartment</span></div>
+      <span class="font-bold text-lg tracking-tight text-slate-800">Pacific Property Management</span>
+    </div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">FAQ & Assistant</a>
+      <a href="portal-knowledge" class="px-3 py-2 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg">Knowledge Base</a>
+      <a href="portal-chat" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Tenant Portal</a>
+      <a href="admin-home" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Admin Panel</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <div class="flex items-center gap-2"><div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">ST</div><span class="text-sm font-medium hidden sm:inline">Sarah T.</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="pt-20 pb-12 max-w-6xl mx-auto px-4">
+  <!-- Header -->
+  <div class="text-center mb-10">
+    <h1 class="text-3xl font-extrabold mb-3">Knowledge Base</h1>
+    <p class="text-slate-500 max-w-xl mx-auto">Find answers to common questions about your lease, maintenance, payments, community policies, and more.</p>
+    <div class="max-w-xl mx-auto mt-5 relative">
+      <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+      <input type="text" placeholder="Search articles..." class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500 focus:border-teal-500"/>
+    </div>
+  </div>
+
+  <!-- Category Tiles -->
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-12">
+    <a href="portal-article" class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-teal-300 transition-all group">
+      <span class="material-symbols-outlined text-3xl text-teal-600 mb-3 block group-hover:scale-110 transition-transform">rocket_launch</span>
+      <h3 class="font-bold mb-1">Getting Started</h3>
+      <p class="text-sm text-slate-500">Move-in guides, portal setup, essential info for new residents</p>
+      <div class="text-xs text-teal-600 font-medium mt-3">8 articles &rarr;</div>
+    </a>
+    <a href="portal-article" class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-teal-300 transition-all group">
+      <span class="material-symbols-outlined text-3xl text-teal-600 mb-3 block group-hover:scale-110 transition-transform">build</span>
+      <h3 class="font-bold mb-1">Maintenance & Repairs</h3>
+      <p class="text-sm text-slate-500">How to submit requests, emergency procedures, repair timelines</p>
+      <div class="text-xs text-teal-600 font-medium mt-3">12 articles &rarr;</div>
+    </a>
+    <a href="portal-article" class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-teal-300 transition-all group">
+      <span class="material-symbols-outlined text-3xl text-teal-600 mb-3 block group-hover:scale-110 transition-transform">description</span>
+      <h3 class="font-bold mb-1">Lease & Policies</h3>
+      <p class="text-sm text-slate-500">Lease terms, renewals, pet policy, subletting, move-out procedures</p>
+      <div class="text-xs text-teal-600 font-medium mt-3">9 articles &rarr;</div>
+    </a>
+    <a href="portal-article" class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-teal-300 transition-all group">
+      <span class="material-symbols-outlined text-3xl text-teal-600 mb-3 block group-hover:scale-110 transition-transform">payments</span>
+      <h3 class="font-bold mb-1">Payments & Billing</h3>
+      <p class="text-sm text-slate-500">Rent payments, autopay, late fees, security deposits, refunds</p>
+      <div class="text-xs text-teal-600 font-medium mt-3">7 articles &rarr;</div>
+    </a>
+    <a href="portal-article" class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-teal-300 transition-all group">
+      <span class="material-symbols-outlined text-3xl text-teal-600 mb-3 block group-hover:scale-110 transition-transform">gavel</span>
+      <h3 class="font-bold mb-1">Community Rules</h3>
+      <p class="text-sm text-slate-500">Parking, noise policies, pool hours, guest rules, trash guidelines</p>
+      <div class="text-xs text-teal-600 font-medium mt-3">6 articles &rarr;</div>
+    </a>
+    <a href="portal-article" class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-teal-300 transition-all group">
+      <span class="material-symbols-outlined text-3xl text-teal-600 mb-3 block group-hover:scale-110 transition-transform">folder_open</span>
+      <h3 class="font-bold mb-1">Forms & Documents</h3>
+      <p class="text-sm text-slate-500">Downloadable forms, move-in/out checklists, applications</p>
+      <div class="text-xs text-teal-600 font-medium mt-3">5 articles &rarr;</div>
+    </a>
+  </div>
+
+  <div class="grid lg:grid-cols-3 gap-8">
+    <!-- Recently Updated -->
+    <div class="lg:col-span-2">
+      <h2 class="text-xl font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-teal-600">update</span> Recently Updated</h2>
+      <div class="bg-white rounded-xl border border-slate-200 shadow-sm divide-y divide-slate-100">
+        <a href="portal-article" class="flex items-center justify-between px-5 py-4 hover:bg-slate-50 group">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-teal-600 text-lg">build</span>
+            <div>
+              <div class="font-medium text-sm group-hover:text-teal-700">How to Submit a Maintenance Request</div>
+              <div class="text-xs text-slate-500">Maintenance & Repairs &bull; Updated Mar 28, 2026</div>
+            </div>
+          </div>
+          <span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded font-medium">Updated</span>
+        </a>
+        <a href="portal-article" class="flex items-center justify-between px-5 py-4 hover:bg-slate-50 group">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-teal-600 text-lg">payments</span>
+            <div>
+              <div class="font-medium text-sm group-hover:text-teal-700">Setting Up Automatic Rent Payments</div>
+              <div class="text-xs text-slate-500">Payments & Billing &bull; Updated Mar 25, 2026</div>
+            </div>
+          </div>
+          <span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded font-medium">Updated</span>
+        </a>
+        <a href="portal-article" class="flex items-center justify-between px-5 py-4 hover:bg-slate-50 group">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-teal-600 text-lg">gavel</span>
+            <div>
+              <div class="font-medium text-sm group-hover:text-teal-700">2026 Pool Season Rules & Hours</div>
+              <div class="text-xs text-slate-500">Community Rules &bull; Updated Mar 22, 2026</div>
+            </div>
+          </div>
+          <span class="bg-blue-100 text-blue-700 text-xs px-2 py-0.5 rounded font-medium">New</span>
+        </a>
+        <a href="portal-article" class="flex items-center justify-between px-5 py-4 hover:bg-slate-50 group">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-teal-600 text-lg">description</span>
+            <div>
+              <div class="font-medium text-sm group-hover:text-teal-700">Pet Policy &mdash; Complete Guide</div>
+              <div class="text-xs text-slate-500">Lease & Policies &bull; Updated Mar 20, 2026</div>
+            </div>
+          </div>
+          <span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded font-medium">Updated</span>
+        </a>
+        <a href="portal-article" class="flex items-center justify-between px-5 py-4 hover:bg-slate-50 group">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-teal-600 text-lg">rocket_launch</span>
+            <div>
+              <div class="font-medium text-sm group-hover:text-teal-700">New Resident Welcome Guide</div>
+              <div class="text-xs text-slate-500">Getting Started &bull; Updated Mar 18, 2026</div>
+            </div>
+          </div>
+          <span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded font-medium">Updated</span>
+        </a>
+        <a href="portal-article" class="flex items-center justify-between px-5 py-4 hover:bg-slate-50 group">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-teal-600 text-lg">folder_open</span>
+            <div>
+              <div class="font-medium text-sm group-hover:text-teal-700">Move-Out Inspection Checklist</div>
+              <div class="text-xs text-slate-500">Forms & Documents &bull; Updated Mar 15, 2026</div>
+            </div>
+          </div>
+          <span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded font-medium">Updated</span>
+        </a>
+        <a href="portal-article" class="flex items-center justify-between px-5 py-4 hover:bg-slate-50 group">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-teal-600 text-lg">build</span>
+            <div>
+              <div class="font-medium text-sm group-hover:text-teal-700">Emergency Maintenance: What Qualifies & What to Do</div>
+              <div class="text-xs text-slate-500">Maintenance & Repairs &bull; Updated Mar 12, 2026</div>
+            </div>
+          </div>
+          <span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded font-medium">Updated</span>
+        </a>
+        <a href="portal-article" class="flex items-center justify-between px-5 py-4 hover:bg-slate-50 group">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-teal-600 text-lg">payments</span>
+            <div>
+              <div class="font-medium text-sm group-hover:text-teal-700">Understanding Your Lease Charges Breakdown</div>
+              <div class="text-xs text-slate-500">Payments & Billing &bull; Updated Mar 10, 2026</div>
+            </div>
+          </div>
+          <span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded font-medium">Updated</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Popular Articles Sidebar -->
+    <div>
+      <h2 class="text-xl font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-teal-600">trending_up</span> Most Popular</h2>
+      <div class="bg-white rounded-xl border border-slate-200 shadow-sm divide-y divide-slate-100">
+        <a href="portal-article" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-50 group">
+          <span class="text-lg font-extrabold text-teal-600 w-6 text-center">1</span>
+          <div>
+            <div class="text-sm font-medium group-hover:text-teal-700">How to Submit a Maintenance Request</div>
+            <div class="text-xs text-slate-500">2,847 views</div>
+          </div>
+        </a>
+        <a href="portal-article" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-50 group">
+          <span class="text-lg font-extrabold text-teal-600 w-6 text-center">2</span>
+          <div>
+            <div class="text-sm font-medium group-hover:text-teal-700">Rent Payment Methods & Deadlines</div>
+            <div class="text-xs text-slate-500">2,103 views</div>
+          </div>
+        </a>
+        <a href="portal-article" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-50 group">
+          <span class="text-lg font-extrabold text-teal-600 w-6 text-center">3</span>
+          <div>
+            <div class="text-sm font-medium group-hover:text-teal-700">Parking Rules & Vehicle Registration</div>
+            <div class="text-xs text-slate-500">1,876 views</div>
+          </div>
+        </a>
+        <a href="portal-article" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-50 group">
+          <span class="text-lg font-extrabold text-teal-600 w-6 text-center">4</span>
+          <div>
+            <div class="text-sm font-medium group-hover:text-teal-700">Pet Policy &mdash; Complete Guide</div>
+            <div class="text-xs text-slate-500">1,654 views</div>
+          </div>
+        </a>
+        <a href="portal-article" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-50 group">
+          <span class="text-lg font-extrabold text-teal-600 w-6 text-center">5</span>
+          <div>
+            <div class="text-sm font-medium group-hover:text-teal-700">How to Renew Your Lease</div>
+            <div class="text-xs text-slate-500">1,492 views</div>
+          </div>
+        </a>
+        <a href="portal-article" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-50 group">
+          <span class="text-lg font-extrabold text-teal-600 w-6 text-center">6</span>
+          <div>
+            <div class="text-sm font-medium group-hover:text-teal-700">Guest & Visitor Policies</div>
+            <div class="text-xs text-slate-500">1,287 views</div>
+          </div>
+        </a>
+        <a href="portal-article" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-50 group">
+          <span class="text-lg font-extrabold text-teal-600 w-6 text-center">7</span>
+          <div>
+            <div class="text-sm font-medium group-hover:text-teal-700">Move-Out Procedures & Deposit Return</div>
+            <div class="text-xs text-slate-500">1,134 views</div>
+          </div>
+        </a>
+        <a href="portal-article" class="flex items-center gap-3 px-4 py-3 hover:bg-slate-50 group">
+          <span class="text-lg font-extrabold text-teal-600 w-6 text-center">8</span>
+          <div>
+            <div class="text-sm font-medium group-hover:text-teal-700">Setting Up Your Tenant Portal Account</div>
+            <div class="text-xs text-slate-500">1,021 views</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Ask AI CTA -->
+      <div class="mt-6 bg-gradient-to-br from-teal-600 to-slate-700 rounded-xl p-5 text-white">
+        <span class="material-symbols-outlined text-3xl mb-2">smart_toy</span>
+        <h3 class="font-bold mb-1">Can't find what you need?</h3>
+        <p class="text-sm text-teal-100 mb-3">Our AI assistant can answer questions based on all our policies and documents.</p>
+        <a href="portal-chat" class="inline-flex items-center gap-1 bg-white text-teal-700 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-teal-50"><span class="material-symbols-outlined text-lg">chat</span> Ask Assistant</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-slate-800 text-slate-400 py-8 mt-8">
+  <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-xs">
+    <div>Pacific Property Management &copy; 2026. All rights reserved.</div>
+    <div class="flex items-center gap-1 mt-2 md:mt-0">Powered by <a href="https://etitechnology.com" class="text-teal-400 hover:text-teal-300 font-medium ml-1">ETI Technology</a></div>
+  </div>
+</footer>
+</body></html>

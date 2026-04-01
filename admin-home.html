@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard | Pacific Property Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-white border-b border-slate-200 shadow-sm fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 bg-teal-600 rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl" style="font-variation-settings:'FILL' 1;">apartment</span></div>
+      <span class="font-bold text-lg tracking-tight text-slate-800">Pacific Property Management</span>
+    </div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">FAQ & Assistant</a>
+      <a href="portal-knowledge" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Knowledge Base</a>
+      <a href="portal-chat" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Tenant Portal</a>
+      <a href="admin-home" class="px-3 py-2 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg">Admin Panel</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button class="relative p-2 text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span></button>
+      <div class="flex items-center gap-2"><div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">SC</div><span class="text-sm font-medium hidden sm:inline">Sarah Chen</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="flex pt-16">
+  <!-- Admin Sidebar -->
+  <aside class="w-56 bg-slate-800 text-slate-300 min-h-screen fixed left-0 top-16 overflow-y-auto pb-8">
+    <nav class="p-3 space-y-1 text-sm">
+      <a href="admin-home" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-slate-700 text-white font-medium"><span class="material-symbols-outlined text-lg">dashboard</span>Dashboard</a>
+      <a href="admin-articles" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">article</span>Articles</a>
+      <a href="admin-article-edit" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">edit_note</span>Article Editor</a>
+      <a href="admin-documents" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">folder_open</span>Documents</a>
+      <a href="admin-ai-config" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">smart_toy</span>AI Config</a>
+      <a href="admin-analytics" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">analytics</span>Analytics</a>
+      <a href="admin-settings" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">settings</span>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-56 flex-1 p-6 min-h-screen">
+    <div class="flex justify-between items-center mb-6">
+      <div><h1 class="text-2xl font-extrabold">Knowledge Assistant Dashboard</h1><p class="text-slate-500 text-sm">Wednesday, April 1, 2026 &mdash; Good morning, Sarah</p></div>
+      <div class="flex gap-2">
+        <a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1"><span class="material-symbols-outlined text-lg">add</span> New Article</a>
+        <button class="bg-white border border-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 flex items-center gap-1"><span class="material-symbols-outlined text-lg">download</span> Export</button>
+      </div>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <div class="flex items-center justify-between mb-2"><span class="text-xs text-slate-500 uppercase font-semibold">Total Articles</span><span class="material-symbols-outlined text-teal-600">article</span></div>
+        <div class="text-3xl font-extrabold">47</div>
+        <div class="text-xs text-slate-500 mt-1">42 published &bull; 3 draft &bull; 2 archived</div>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <div class="flex items-center justify-between mb-2"><span class="text-xs text-slate-500 uppercase font-semibold">Questions This Week</span><span class="material-symbols-outlined text-blue-600">chat</span></div>
+        <div class="text-3xl font-extrabold">156</div>
+        <div class="text-xs text-green-600 mt-1 font-medium">+18% vs last week</div>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <div class="flex items-center justify-between mb-2"><span class="text-xs text-slate-500 uppercase font-semibold">Unanswered</span><span class="material-symbols-outlined text-red-500">help</span></div>
+        <div class="text-3xl font-extrabold text-red-600">8</div>
+        <div class="text-xs text-slate-500 mt-1">3 need urgent attention</div>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <div class="flex items-center justify-between mb-2"><span class="text-xs text-slate-500 uppercase font-semibold">Satisfaction</span><span class="material-symbols-outlined text-green-600">sentiment_satisfied</span></div>
+        <div class="text-3xl font-extrabold">94<span class="text-lg text-slate-400 font-normal">%</span></div>
+        <div class="text-xs text-green-600 mt-1 font-medium">+2% vs last month</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Trending Questions -->
+      <div class="lg:col-span-2 bg-white rounded-xl shadow-sm border border-slate-200">
+        <div class="p-5 border-b border-slate-200 flex justify-between items-center">
+          <h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-teal-600 text-lg">trending_up</span> Trending Questions This Week</h3>
+          <a href="admin-analytics" class="text-sm text-teal-600 font-medium hover:underline">View All</a>
+        </div>
+        <div class="divide-y divide-slate-100">
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">1</span>
+              <div><div class="font-medium text-sm">How do I submit a maintenance request?</div><div class="text-xs text-slate-500">Asked 34 times &bull; Answered by article</div></div>
+            </div>
+            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Covered</span>
+          </div>
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">2</span>
+              <div><div class="font-medium text-sm">When is rent due and what are the late fees?</div><div class="text-xs text-slate-500">Asked 28 times &bull; Answered by article</div></div>
+            </div>
+            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Covered</span>
+          </div>
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">3</span>
+              <div><div class="font-medium text-sm">Can I have a dog in my apartment?</div><div class="text-xs text-slate-500">Asked 22 times &bull; Answered by article + document</div></div>
+            </div>
+            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Covered</span>
+          </div>
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">4</span>
+              <div><div class="font-medium text-sm">What are the pool hours this summer?</div><div class="text-xs text-slate-500">Asked 19 times &bull; Answered by article</div></div>
+            </div>
+            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Covered</span>
+          </div>
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">5</span>
+              <div><div class="font-medium text-sm">How do I renew my lease?</div><div class="text-xs text-slate-500">Asked 16 times &bull; Answered by article</div></div>
+            </div>
+            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Covered</span>
+          </div>
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">6</span>
+              <div><div class="font-medium text-sm">Is there EV charging available?</div><div class="text-xs text-slate-500">Asked 12 times &bull; No matching article</div></div>
+            </div>
+            <span class="bg-red-100 text-red-700 px-2 py-0.5 rounded text-xs font-medium">Gap</span>
+          </div>
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">7</span>
+              <div><div class="font-medium text-sm">Where is the nearest package locker?</div><div class="text-xs text-slate-500">Asked 11 times &bull; No matching article</div></div>
+            </div>
+            <span class="bg-red-100 text-red-700 px-2 py-0.5 rounded text-xs font-medium">Gap</span>
+          </div>
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">8</span>
+              <div><div class="font-medium text-sm">How do I set up autopay?</div><div class="text-xs text-slate-500">Asked 10 times &bull; Answered by article</div></div>
+            </div>
+            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Covered</span>
+          </div>
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">9</span>
+              <div><div class="font-medium text-sm">Can I paint my walls?</div><div class="text-xs text-slate-500">Asked 9 times &bull; Partial match in lease docs</div></div>
+            </div>
+            <span class="bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded text-xs font-medium">Partial</span>
+          </div>
+          <div class="flex items-center justify-between px-5 py-3">
+            <div class="flex items-center gap-3">
+              <span class="text-lg font-extrabold text-teal-600 w-6 text-center">10</span>
+              <div><div class="font-medium text-sm">What&rsquo;s the guest parking policy?</div><div class="text-xs text-slate-500">Asked 8 times &bull; Answered by article</div></div>
+            </div>
+            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs font-medium">Covered</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="space-y-6">
+        <!-- Knowledge Gaps -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+          <div class="p-5 border-b border-slate-200"><h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-red-500 text-lg">report</span> Knowledge Gaps <span class="bg-red-100 text-red-700 text-xs px-2 py-0.5 rounded-full font-medium ml-1">8</span></h3></div>
+          <div class="divide-y divide-slate-100">
+            <div class="p-4">
+              <div class="text-xs font-semibold text-slate-400 uppercase mb-2">Amenities & Facilities</div>
+              <div class="space-y-1.5 text-sm">
+                <div class="flex items-center justify-between"><span class="text-slate-700">Is there EV charging available?</span><span class="text-xs text-slate-400">12x</span></div>
+                <div class="flex items-center justify-between"><span class="text-slate-700">Where is the nearest package locker?</span><span class="text-xs text-slate-400">11x</span></div>
+                <div class="flex items-center justify-between"><span class="text-slate-700">Does the gym have free weights?</span><span class="text-xs text-slate-400">6x</span></div>
+              </div>
+            </div>
+            <div class="p-4">
+              <div class="text-xs font-semibold text-slate-400 uppercase mb-2">Unit Modifications</div>
+              <div class="space-y-1.5 text-sm">
+                <div class="flex items-center justify-between"><span class="text-slate-700">Can I paint my walls?</span><span class="text-xs text-slate-400">9x</span></div>
+                <div class="flex items-center justify-between"><span class="text-slate-700">Am I allowed to install a Ring doorbell?</span><span class="text-xs text-slate-400">7x</span></div>
+              </div>
+            </div>
+            <div class="p-4">
+              <div class="text-xs font-semibold text-slate-400 uppercase mb-2">Move-In / Move-Out</div>
+              <div class="space-y-1.5 text-sm">
+                <div class="flex items-center justify-between"><span class="text-slate-700">Can I schedule a move-in on weekends?</span><span class="text-xs text-slate-400">5x</span></div>
+                <div class="flex items-center justify-between"><span class="text-slate-700">What&rsquo;s the elevator reservation process?</span><span class="text-xs text-slate-400">4x</span></div>
+                <div class="flex items-center justify-between"><span class="text-slate-700">Where do I return my keys at move-out?</span><span class="text-xs text-slate-400">3x</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="p-4 border-t border-slate-200">
+            <a href="admin-article-edit" class="w-full block text-center bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg text-sm font-medium">Create Articles for Gaps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="mt-6 bg-white rounded-xl shadow-sm border border-slate-200">
+      <div class="p-5 border-b border-slate-200 flex justify-between items-center">
+        <h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-teal-600 text-lg">history</span> Recent Activity</h3>
+        <span class="text-xs text-slate-500">Last 7 days</span>
+      </div>
+      <div class="divide-y divide-slate-100">
+        <div class="flex items-center gap-4 px-5 py-3">
+          <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-green-600 text-lg">add_circle</span></div>
+          <div class="flex-1"><div class="text-sm"><strong>Marcus Williams</strong> published <a href="admin-article-edit" class="text-teal-600 hover:underline">"2026 Pool Season Rules & Hours"</a></div><div class="text-xs text-slate-500">Today at 9:15 AM</div></div>
+        </div>
+        <div class="flex items-center gap-4 px-5 py-3">
+          <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-blue-600 text-lg">edit</span></div>
+          <div class="flex-1"><div class="text-sm"><strong>Lisa Park</strong> updated <a href="admin-article-edit" class="text-teal-600 hover:underline">"Pet Policy &mdash; Complete Guide"</a></div><div class="text-xs text-slate-500">Yesterday at 3:42 PM</div></div>
+        </div>
+        <div class="flex items-center gap-4 px-5 py-3">
+          <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-purple-600 text-lg">upload_file</span></div>
+          <div class="flex-1"><div class="text-sm"><strong>James Rodriguez</strong> uploaded <a href="admin-documents" class="text-teal-600 hover:underline">"HOA Meeting Minutes - March"</a></div><div class="text-xs text-slate-500">Yesterday at 11:20 AM</div></div>
+        </div>
+        <div class="flex items-center gap-4 px-5 py-3">
+          <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-blue-600 text-lg">edit</span></div>
+          <div class="flex-1"><div class="text-sm"><strong>Sarah Chen</strong> updated <a href="admin-article-edit" class="text-teal-600 hover:underline">"How to Submit a Maintenance Request"</a></div><div class="text-xs text-slate-500">Mar 28 at 2:10 PM</div></div>
+        </div>
+        <div class="flex items-center gap-4 px-5 py-3">
+          <div class="w-8 h-8 bg-yellow-100 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-yellow-600 text-lg">thumb_down</span></div>
+          <div class="flex-1"><div class="text-sm">Negative feedback on <a href="admin-article-edit" class="text-teal-600 hover:underline">"Understanding Lease Charges"</a> &mdash; <span class="text-slate-500">"Didn't explain utility billing clearly"</span></div><div class="text-xs text-slate-500">Mar 27 at 5:33 PM</div></div>
+        </div>
+        <div class="flex items-center gap-4 px-5 py-3">
+          <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-green-600 text-lg">add_circle</span></div>
+          <div class="flex-1"><div class="text-sm"><strong>Lisa Park</strong> published <a href="admin-article-edit" class="text-teal-600 hover:underline">"Setting Up Automatic Rent Payments"</a></div><div class="text-xs text-slate-500">Mar 25 at 10:05 AM</div></div>
+        </div>
+        <div class="flex items-center gap-4 px-5 py-3">
+          <div class="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-red-600 text-lg">smart_toy</span></div>
+          <div class="flex-1"><div class="text-sm">AI escalated conversation to staff &mdash; tenant asked about <span class="text-slate-500">"legal rights to withhold rent"</span></div><div class="text-xs text-slate-500">Mar 25 at 8:47 AM</div></div>
+        </div>
+        <div class="flex items-center gap-4 px-5 py-3">
+          <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-purple-600 text-lg">upload_file</span></div>
+          <div class="flex-1"><div class="text-sm"><strong>James Rodriguez</strong> uploaded <a href="admin-documents" class="text-teal-600 hover:underline">"Landscaping Schedule Q2 2026"</a></div><div class="text-xs text-slate-500">Mar 24 at 1:30 PM</div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Articles | Pacific Property Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-white border-b border-slate-200 shadow-sm fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 bg-teal-600 rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl" style="font-variation-settings:'FILL' 1;">apartment</span></div>
+      <span class="font-bold text-lg tracking-tight text-slate-800">Pacific Property Management</span>
+    </div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">FAQ & Assistant</a>
+      <a href="portal-knowledge" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Knowledge Base</a>
+      <a href="portal-chat" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Tenant Portal</a>
+      <a href="admin-home" class="px-3 py-2 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg">Admin Panel</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button class="relative p-2 text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span></button>
+      <div class="flex items-center gap-2"><div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">SC</div><span class="text-sm font-medium hidden sm:inline">Sarah Chen</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="flex pt-16">
+  <!-- Admin Sidebar -->
+  <aside class="w-56 bg-slate-800 text-slate-300 min-h-screen fixed left-0 top-16 overflow-y-auto pb-8">
+    <nav class="p-3 space-y-1 text-sm">
+      <a href="admin-home" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">dashboard</span>Dashboard</a>
+      <a href="admin-articles" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-slate-700 text-white font-medium"><span class="material-symbols-outlined text-lg">article</span>Articles</a>
+      <a href="admin-article-edit" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">edit_note</span>Article Editor</a>
+      <a href="admin-documents" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">folder_open</span>Documents</a>
+      <a href="admin-ai-config" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">smart_toy</span>AI Config</a>
+      <a href="admin-analytics" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">analytics</span>Analytics</a>
+      <a href="admin-settings" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">settings</span>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-56 flex-1 p-6 min-h-screen">
+    <div class="flex justify-between items-center mb-6">
+      <div><h1 class="text-2xl font-extrabold">Articles</h1><p class="text-slate-500 text-sm">Manage your knowledge base content</p></div>
+      <div class="flex gap-2">
+        <a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1"><span class="material-symbols-outlined text-lg">add</span> New Article</a>
+        <button class="bg-white border border-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 flex items-center gap-1"><span class="material-symbols-outlined text-lg">upload</span> Import</button>
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 mb-6">
+      <div class="flex flex-wrap gap-3 items-center">
+        <div class="relative flex-1 min-w-[200px]">
+          <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg">search</span>
+          <input type="text" placeholder="Search articles..." class="w-full pl-10 pr-4 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500 focus:border-teal-500"/>
+        </div>
+        <select class="px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500">
+          <option>All Categories</option>
+          <option>Getting Started</option>
+          <option>Maintenance & Repairs</option>
+          <option>Lease & Policies</option>
+          <option>Payments & Billing</option>
+          <option>Community Rules</option>
+          <option>Forms & Documents</option>
+        </select>
+        <select class="px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500">
+          <option>All Statuses</option>
+          <option>Published</option>
+          <option>Draft</option>
+          <option>Archived</option>
+        </select>
+        <select class="px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500">
+          <option>Sort: Last Updated</option>
+          <option>Sort: Most Views</option>
+          <option>Sort: Helpfulness</option>
+          <option>Sort: Title A-Z</option>
+        </select>
+      </div>
+      <div class="flex items-center gap-3 mt-3 text-xs text-slate-500">
+        <span>Showing 24 of 47 articles</span>
+        <span class="text-slate-300">|</span>
+        <button class="text-teal-600 font-medium hover:underline">Select All</button>
+        <button class="text-slate-400">Bulk Archive</button>
+        <button class="text-slate-400">Bulk Publish</button>
+      </div>
+    </div>
+
+    <!-- Articles Table -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+      <table class="w-full text-sm">
+        <thead class="bg-slate-50 border-b border-slate-200">
+          <tr>
+            <th class="px-4 py-3 text-left w-8"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></th>
+            <th class="px-4 py-3 text-left font-semibold text-slate-600">Title</th>
+            <th class="px-4 py-3 text-left font-semibold text-slate-600">Category</th>
+            <th class="px-4 py-3 text-left font-semibold text-slate-600">Last Updated</th>
+            <th class="px-4 py-3 text-right font-semibold text-slate-600">Views</th>
+            <th class="px-4 py-3 text-right font-semibold text-slate-600">Helpful %</th>
+            <th class="px-4 py-3 text-center font-semibold text-slate-600">Status</th>
+            <th class="px-4 py-3 text-center font-semibold text-slate-600">Actions</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100">
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">How to Submit a Maintenance Request</a></td>
+            <td class="px-4 py-3"><span class="bg-orange-100 text-orange-700 text-xs px-2 py-0.5 rounded-full">Maintenance & Repairs</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 28, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">2,847</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">95%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Rent Payment Methods & Deadlines</a></td>
+            <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 text-xs px-2 py-0.5 rounded-full">Payments & Billing</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 25, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">2,103</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">92%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Parking Rules & Vehicle Registration</a></td>
+            <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 text-xs px-2 py-0.5 rounded-full">Community Rules</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 20, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">1,876</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">88%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Pet Policy &mdash; Complete Guide</a></td>
+            <td class="px-4 py-3"><span class="bg-indigo-100 text-indigo-700 text-xs px-2 py-0.5 rounded-full">Lease & Policies</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 20, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">1,654</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">91%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">How to Renew Your Lease</a></td>
+            <td class="px-4 py-3"><span class="bg-indigo-100 text-indigo-700 text-xs px-2 py-0.5 rounded-full">Lease & Policies</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 18, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">1,492</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">89%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Guest & Visitor Policies</a></td>
+            <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 text-xs px-2 py-0.5 rounded-full">Community Rules</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 15, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">1,287</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">86%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Move-Out Procedures & Deposit Return</a></td>
+            <td class="px-4 py-3"><span class="bg-indigo-100 text-indigo-700 text-xs px-2 py-0.5 rounded-full">Lease & Policies</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 15, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">1,134</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">90%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Setting Up Your Tenant Portal Account</a></td>
+            <td class="px-4 py-3"><span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full">Getting Started</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 12, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">1,021</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">94%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">New Resident Welcome Guide</a></td>
+            <td class="px-4 py-3"><span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full">Getting Started</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 10, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">987</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">96%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Emergency Maintenance: What Qualifies & What to Do</a></td>
+            <td class="px-4 py-3"><span class="bg-orange-100 text-orange-700 text-xs px-2 py-0.5 rounded-full">Maintenance & Repairs</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 8, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">945</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">93%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Setting Up Automatic Rent Payments</a></td>
+            <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 text-xs px-2 py-0.5 rounded-full">Payments & Billing</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 5, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">876</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">97%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">2026 Pool Season Rules & Hours</a></td>
+            <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 text-xs px-2 py-0.5 rounded-full">Community Rules</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 22, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">834</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">91%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Understanding Your Lease Charges Breakdown</a></td>
+            <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 text-xs px-2 py-0.5 rounded-full">Payments & Billing</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 10, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">789</td>
+            <td class="px-4 py-3 text-right"><span class="text-yellow-600 font-medium">78%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Quiet Hours & Noise Policies</a></td>
+            <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 text-xs px-2 py-0.5 rounded-full">Community Rules</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 5, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">756</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">85%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Move-In Day: What to Expect</a></td>
+            <td class="px-4 py-3"><span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full">Getting Started</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 1, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">723</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">93%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Subletting Your Apartment</a></td>
+            <td class="px-4 py-3"><span class="bg-indigo-100 text-indigo-700 text-xs px-2 py-0.5 rounded-full">Lease & Policies</span></td>
+            <td class="px-4 py-3 text-slate-500">Feb 28, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">634</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">87%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Appliance Maintenance Tips for Tenants</a></td>
+            <td class="px-4 py-3"><span class="bg-orange-100 text-orange-700 text-xs px-2 py-0.5 rounded-full">Maintenance & Repairs</span></td>
+            <td class="px-4 py-3 text-slate-500">Feb 25, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">589</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">90%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Trash & Recycling Schedule</a></td>
+            <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 text-xs px-2 py-0.5 rounded-full">Community Rules</span></td>
+            <td class="px-4 py-3 text-slate-500">Feb 20, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">534</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">84%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Late Fee Policy & Payment Plans</a></td>
+            <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 text-xs px-2 py-0.5 rounded-full">Payments & Billing</span></td>
+            <td class="px-4 py-3 text-slate-500">Feb 18, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">498</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">82%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Move-Out Inspection Checklist</a></td>
+            <td class="px-4 py-3"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full">Forms & Documents</span></td>
+            <td class="px-4 py-3 text-slate-500">Feb 15, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">467</td>
+            <td class="px-4 py-3 text-right"><span class="text-green-600 font-medium">91%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-green-100 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Published</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50 bg-yellow-50/50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">EV Charging Station Guide</a></td>
+            <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 text-xs px-2 py-0.5 rounded-full">Community Rules</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 30, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">&mdash;</td>
+            <td class="px-4 py-3 text-right"><span class="text-slate-400">&mdash;</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-yellow-100 text-yellow-700 text-xs px-2 py-0.5 rounded-full font-medium">Draft</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50 bg-yellow-50/50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Package Delivery & Locker Information</a></td>
+            <td class="px-4 py-3"><span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full">Getting Started</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 29, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">&mdash;</td>
+            <td class="px-4 py-3 text-right"><span class="text-slate-400">&mdash;</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-yellow-100 text-yellow-700 text-xs px-2 py-0.5 rounded-full font-medium">Draft</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50 bg-yellow-50/50">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">Unit Modification Request Process</a></td>
+            <td class="px-4 py-3"><span class="bg-indigo-100 text-indigo-700 text-xs px-2 py-0.5 rounded-full">Lease & Policies</span></td>
+            <td class="px-4 py-3 text-slate-500">Mar 28, 2026</td>
+            <td class="px-4 py-3 text-right font-medium">&mdash;</td>
+            <td class="px-4 py-3 text-right"><span class="text-slate-400">&mdash;</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-yellow-100 text-yellow-700 text-xs px-2 py-0.5 rounded-full font-medium">Draft</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50 opacity-60">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">COVID-19 Common Area Protocols (2024)</a></td>
+            <td class="px-4 py-3"><span class="bg-purple-100 text-purple-700 text-xs px-2 py-0.5 rounded-full">Community Rules</span></td>
+            <td class="px-4 py-3 text-slate-500">Dec 1, 2024</td>
+            <td class="px-4 py-3 text-right font-medium">2,156</td>
+            <td class="px-4 py-3 text-right"><span class="text-slate-400">76%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-slate-200 text-slate-600 text-xs px-2 py-0.5 rounded-full font-medium">Archived</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+          <tr class="hover:bg-slate-50 opacity-60">
+            <td class="px-4 py-3"><input type="checkbox" class="rounded border-slate-300 text-teal-600 focus:ring-teal-500"/></td>
+            <td class="px-4 py-3"><a href="admin-article-edit" class="font-medium text-teal-700 hover:underline">2025 Rent Increase Notice FAQ</a></td>
+            <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 text-xs px-2 py-0.5 rounded-full">Payments & Billing</span></td>
+            <td class="px-4 py-3 text-slate-500">Jan 5, 2025</td>
+            <td class="px-4 py-3 text-right font-medium">1,890</td>
+            <td class="px-4 py-3 text-right"><span class="text-slate-400">71%</span></td>
+            <td class="px-4 py-3 text-center"><span class="bg-slate-200 text-slate-600 text-xs px-2 py-0.5 rounded-full font-medium">Archived</span></td>
+            <td class="px-4 py-3 text-center"><a href="admin-article-edit" class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></a></td>
+          </tr>
+        </tbody>
+      </table>
+      <!-- Pagination -->
+      <div class="px-5 py-4 border-t border-slate-200 flex items-center justify-between">
+        <span class="text-sm text-slate-500">Showing 1-24 of 47 articles</span>
+        <div class="flex items-center gap-1">
+          <button class="px-3 py-1.5 rounded-lg text-sm bg-teal-600 text-white font-medium">1</button>
+          <button class="px-3 py-1.5 rounded-lg text-sm hover:bg-slate-100 text-slate-600">2</button>
+          <button class="px-3 py-1.5 rounded-lg text-sm hover:bg-slate-100 text-slate-600 flex items-center gap-1"><span class="material-symbols-outlined text-lg">chevron_right</span></button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

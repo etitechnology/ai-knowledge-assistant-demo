@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Assistant Chat | Pacific Property Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-white border-b border-slate-200 shadow-sm fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 bg-teal-600 rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl" style="font-variation-settings:'FILL' 1;">apartment</span></div>
+      <span class="font-bold text-lg tracking-tight text-slate-800">Pacific Property Management</span>
+    </div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">FAQ & Assistant</a>
+      <a href="portal-knowledge" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Knowledge Base</a>
+      <a href="portal-chat" class="px-3 py-2 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg">Tenant Portal</a>
+      <a href="admin-home" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Admin Panel</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <div class="flex items-center gap-2"><div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">ST</div><span class="text-sm font-medium hidden sm:inline">Sarah T.</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="pt-16 flex h-[calc(100vh-4rem)]">
+  <!-- Conversation History Sidebar -->
+  <aside class="w-72 bg-white border-r border-slate-200 flex flex-col hidden md:flex">
+    <div class="p-4 border-b border-slate-200">
+      <button class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2.5 rounded-lg text-sm font-medium flex items-center justify-center gap-2"><span class="material-symbols-outlined text-lg">add</span> New Conversation</button>
+    </div>
+    <div class="px-4 py-2"><div class="text-xs font-semibold text-slate-400 uppercase">Today</div></div>
+    <div class="flex-1 overflow-y-auto">
+      <a href="#" class="block px-4 py-3 bg-teal-50 border-l-2 border-teal-600">
+        <div class="font-medium text-sm text-teal-800 truncate">Maintenance request process</div>
+        <div class="text-xs text-slate-500 mt-0.5">Just now &bull; 6 messages</div>
+      </a>
+      <a href="#" class="block px-4 py-3 hover:bg-slate-50">
+        <div class="font-medium text-sm truncate">Parking rules for guests</div>
+        <div class="text-xs text-slate-500 mt-0.5">2 hours ago &bull; 4 messages</div>
+      </a>
+      <div class="px-4 py-2"><div class="text-xs font-semibold text-slate-400 uppercase">Yesterday</div></div>
+      <a href="#" class="block px-4 py-3 hover:bg-slate-50">
+        <div class="font-medium text-sm truncate">Lease renewal options</div>
+        <div class="text-xs text-slate-500 mt-0.5">Yesterday &bull; 8 messages</div>
+      </a>
+      <a href="#" class="block px-4 py-3 hover:bg-slate-50">
+        <div class="font-medium text-sm truncate">Pet deposit questions</div>
+        <div class="text-xs text-slate-500 mt-0.5">Yesterday &bull; 3 messages</div>
+      </a>
+      <div class="px-4 py-2"><div class="text-xs font-semibold text-slate-400 uppercase">This Week</div></div>
+      <a href="#" class="block px-4 py-3 hover:bg-slate-50">
+        <div class="font-medium text-sm truncate">Pool hours question</div>
+        <div class="text-xs text-slate-500 mt-0.5">Mar 29 &bull; 2 messages</div>
+      </a>
+      <a href="#" class="block px-4 py-3 hover:bg-slate-50">
+        <div class="font-medium text-sm truncate">Rent payment confirmation</div>
+        <div class="text-xs text-slate-500 mt-0.5">Mar 28 &bull; 5 messages</div>
+      </a>
+      <a href="#" class="block px-4 py-3 hover:bg-slate-50">
+        <div class="font-medium text-sm truncate">Noise complaint process</div>
+        <div class="text-xs text-slate-500 mt-0.5">Mar 27 &bull; 4 messages</div>
+      </a>
+    </div>
+    <div class="p-4 border-t border-slate-200">
+      <button class="w-full text-left flex items-center gap-2 text-sm text-slate-600 hover:text-teal-700 py-2 px-3 rounded-lg hover:bg-slate-50"><span class="material-symbols-outlined text-lg">support_agent</span> Talk to a Human</button>
+      <button class="w-full text-left flex items-center gap-2 text-sm text-slate-600 hover:text-teal-700 py-2 px-3 rounded-lg hover:bg-slate-50"><span class="material-symbols-outlined text-lg">delete_sweep</span> Clear History</button>
+    </div>
+  </aside>
+
+  <!-- Main Chat Area -->
+  <div class="flex-1 flex flex-col">
+    <!-- Chat Header -->
+    <div class="px-6 py-3 bg-white border-b border-slate-200 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 bg-teal-600 rounded-full flex items-center justify-center"><span class="material-symbols-outlined text-white text-lg">smart_toy</span></div>
+        <div>
+          <div class="font-semibold text-sm">Pacific Assistant</div>
+          <div class="text-xs text-green-600 flex items-center gap-1"><span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span> Online &bull; Trained on 47 articles & 12 documents</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button class="p-2 text-slate-400 hover:text-slate-600 rounded-lg hover:bg-slate-50"><span class="material-symbols-outlined text-lg">download</span></button>
+        <button class="p-2 text-slate-400 hover:text-slate-600 rounded-lg hover:bg-slate-50"><span class="material-symbols-outlined text-lg">more_vert</span></button>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="flex-1 overflow-y-auto px-6 py-6 space-y-6 bg-slate-50">
+      <!-- Bot Welcome -->
+      <div class="flex gap-3 max-w-3xl">
+        <div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-white text-sm">smart_toy</span></div>
+        <div>
+          <div class="bg-white rounded-2xl rounded-tl-sm px-4 py-3 shadow-sm border border-slate-100">
+            <p class="text-sm">Hi Sarah! I'm the Pacific Assistant. I can help you with maintenance requests, lease questions, payment info, community rules, and more. What can I help you with today?</p>
+          </div>
+          <div class="text-xs text-slate-400 mt-1 ml-1">10:32 AM</div>
+        </div>
+      </div>
+
+      <!-- User Message 1 -->
+      <div class="flex gap-3 justify-end max-w-3xl ml-auto">
+        <div>
+          <div class="bg-teal-600 text-white rounded-2xl rounded-tr-sm px-4 py-3">
+            <p class="text-sm">I have a leaking faucet in my kitchen. How do I get it fixed?</p>
+          </div>
+          <div class="text-xs text-slate-400 mt-1 text-right mr-1">10:33 AM</div>
+        </div>
+        <div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">ST</div>
+      </div>
+
+      <!-- Bot Response 1 -->
+      <div class="flex gap-3 max-w-3xl">
+        <div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-white text-sm">smart_toy</span></div>
+        <div>
+          <div class="bg-white rounded-2xl rounded-tl-sm px-4 py-3 shadow-sm border border-slate-100">
+            <p class="text-sm mb-3">I'm sorry about the leaking faucet! Here's how to submit a maintenance request for it:</p>
+            <ol class="text-sm space-y-1.5 mb-3 pl-4 list-decimal">
+              <li>Go to <strong>Maintenance</strong> in the left menu of your portal</li>
+              <li>Click <strong>"New Maintenance Request"</strong></li>
+              <li>Select category: <strong>Plumbing</strong></li>
+              <li>Set priority to <strong>Medium</strong> (or High if the leak is significant)</li>
+              <li>Describe the issue and upload a photo if possible</li>
+            </ol>
+            <p class="text-sm mb-3">Plumbing requests are typically handled within <strong>1-3 business days</strong>. A technician will contact you to schedule access to your unit.</p>
+            <div class="bg-slate-50 rounded-lg p-2.5 text-xs text-slate-500 flex items-start gap-2 border border-slate-100">
+              <span class="material-symbols-outlined text-sm text-teal-600 mt-0.5">menu_book</span>
+              <div><strong class="text-slate-600">Sources:</strong> <a href="portal-article" class="text-teal-600 hover:underline">How to Submit a Maintenance Request</a>, <a href="portal-article" class="text-teal-600 hover:underline">Understanding Repair Timelines</a></div>
+            </div>
+          </div>
+          <div class="text-xs text-slate-400 mt-1 ml-1">10:33 AM</div>
+        </div>
+      </div>
+
+      <!-- User Message 2 -->
+      <div class="flex gap-3 justify-end max-w-3xl ml-auto">
+        <div>
+          <div class="bg-teal-600 text-white rounded-2xl rounded-tr-sm px-4 py-3">
+            <p class="text-sm">What if the leak gets worse before they come? It's dripping pretty fast.</p>
+          </div>
+          <div class="text-xs text-slate-400 mt-1 text-right mr-1">10:34 AM</div>
+        </div>
+        <div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">ST</div>
+      </div>
+
+      <!-- Bot Response 2 -->
+      <div class="flex gap-3 max-w-3xl">
+        <div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-white text-sm">smart_toy</span></div>
+        <div>
+          <div class="bg-white rounded-2xl rounded-tl-sm px-4 py-3 shadow-sm border border-slate-100">
+            <p class="text-sm mb-3">If the dripping worsens, here are some immediate steps:</p>
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-3 mb-3 text-sm">
+              <p class="font-semibold text-amber-800 mb-1">Temporary Measures:</p>
+              <ul class="list-disc pl-4 text-amber-700 space-y-1 text-xs">
+                <li>Turn off the water supply valve under the sink (turn clockwise)</li>
+                <li>Place a bucket or towel under the drip</li>
+                <li>Take photos/video of the leak for documentation</li>
+              </ul>
+            </div>
+            <p class="text-sm mb-3">If the leak becomes <strong>uncontrollable</strong> (spraying water, flooding), this becomes an <strong>emergency</strong>:</p>
+            <div class="bg-red-50 border border-red-200 rounded-lg p-3 mb-3 text-sm">
+              <p class="font-semibold text-red-700 flex items-center gap-1"><span class="material-symbols-outlined text-sm">emergency</span> Emergency Line: (714) 555-0199</p>
+              <p class="text-xs text-red-600 mt-1">Available 24/7 &mdash; do not wait for the portal</p>
+            </div>
+            <p class="text-sm">Otherwise, when you submit the request, set the priority to <strong>High</strong> instead of Medium. This moves the timeline to <strong>24-48 hours</strong>.</p>
+            <div class="bg-slate-50 rounded-lg p-2.5 text-xs text-slate-500 flex items-start gap-2 border border-slate-100 mt-3">
+              <span class="material-symbols-outlined text-sm text-teal-600 mt-0.5">menu_book</span>
+              <div><strong class="text-slate-600">Sources:</strong> <a href="portal-article" class="text-teal-600 hover:underline">Emergency Maintenance Procedures</a>, <a href="portal-article" class="text-teal-600 hover:underline">Maintenance Request Categories</a></div>
+            </div>
+          </div>
+          <div class="text-xs text-slate-400 mt-1 ml-1">10:34 AM</div>
+        </div>
+      </div>
+
+      <!-- User Message 3 -->
+      <div class="flex gap-3 justify-end max-w-3xl ml-auto">
+        <div>
+          <div class="bg-teal-600 text-white rounded-2xl rounded-tr-sm px-4 py-3">
+            <p class="text-sm">Good to know. One more thing - am I allowed to have a plumber come on my own and deduct it from rent?</p>
+          </div>
+          <div class="text-xs text-slate-400 mt-1 text-right mr-1">10:35 AM</div>
+        </div>
+        <div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">ST</div>
+      </div>
+
+      <!-- Bot Response 3 -->
+      <div class="flex gap-3 max-w-3xl">
+        <div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-white text-sm">smart_toy</span></div>
+        <div>
+          <div class="bg-white rounded-2xl rounded-tl-sm px-4 py-3 shadow-sm border border-slate-100">
+            <p class="text-sm mb-3">This is a great question, but it touches on lease and legal matters where I want to make sure you get the right guidance.</p>
+            <p class="text-sm mb-3">Based on your lease agreement, <strong>tenants should not hire outside contractors</strong> without prior written approval from management. Unauthorized deductions from rent are not permitted under the lease terms.</p>
+            <p class="text-sm mb-3">However, California law does provide tenant rights regarding habitability issues. Since this involves specific legal considerations, I'd recommend:</p>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-sm">
+              <p class="font-semibold text-blue-800 mb-1 flex items-center gap-1"><span class="material-symbols-outlined text-sm">support_agent</span> Speak with our team directly:</p>
+              <ul class="list-disc pl-4 text-blue-700 space-y-1 text-xs">
+                <li><strong>Lisa Park</strong> (Tenant Relations) &mdash; (714) 555-0142</li>
+                <li>Office hours: Mon-Fri, 8:00 AM - 6:00 PM</li>
+                <li>She can discuss your specific situation and options</li>
+              </ul>
+            </div>
+            <div class="bg-slate-50 rounded-lg p-2.5 text-xs text-slate-500 flex items-start gap-2 border border-slate-100 mt-3">
+              <span class="material-symbols-outlined text-sm text-teal-600 mt-0.5">menu_book</span>
+              <div><strong class="text-slate-600">Sources:</strong> <a href="portal-article" class="text-teal-600 hover:underline">Tenant Responsibilities for Repairs</a>, <a href="portal-article" class="text-teal-600 hover:underline">Lease Terms & Conditions</a></div>
+            </div>
+          </div>
+          <div class="text-xs text-slate-400 mt-1 ml-1">10:35 AM</div>
+          <!-- Suggested Follow-ups -->
+          <div class="flex flex-wrap gap-2 mt-3">
+            <button class="bg-white border border-slate-200 hover:border-teal-300 hover:bg-teal-50 rounded-full px-3 py-1.5 text-xs font-medium text-slate-600 hover:text-teal-700">What are my tenant rights?</button>
+            <button class="bg-white border border-slate-200 hover:border-teal-300 hover:bg-teal-50 rounded-full px-3 py-1.5 text-xs font-medium text-slate-600 hover:text-teal-700">Submit a request now</button>
+            <button class="bg-white border border-slate-200 hover:border-teal-300 hover:bg-teal-50 rounded-full px-3 py-1.5 text-xs font-medium text-slate-600 hover:text-teal-700">Contact Lisa Park</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="px-6 py-4 bg-white border-t border-slate-200">
+      <div class="max-w-3xl mx-auto">
+        <div class="flex gap-3">
+          <div class="flex-1 relative">
+            <input type="text" placeholder="Ask a question about your property, lease, or maintenance..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500 focus:border-teal-500 pr-24"/>
+            <div class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-1">
+              <button class="p-1.5 text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined text-lg">attach_file</span></button>
+              <button class="bg-teal-600 hover:bg-teal-700 text-white p-1.5 rounded-lg"><span class="material-symbols-outlined text-lg">send</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between mt-2">
+          <p class="text-xs text-slate-400">Pacific Assistant may occasionally make mistakes. Always verify important information with our staff.</p>
+          <button class="text-xs text-teal-600 hover:text-teal-700 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-sm">support_agent</span> Talk to a human</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

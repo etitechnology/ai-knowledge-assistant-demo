@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Analytics | Pacific Property Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-white border-b border-slate-200 shadow-sm fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 bg-teal-600 rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl" style="font-variation-settings:'FILL' 1;">apartment</span></div>
+      <span class="font-bold text-lg tracking-tight text-slate-800">Pacific Property Management</span>
+    </div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">FAQ & Assistant</a>
+      <a href="portal-knowledge" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Knowledge Base</a>
+      <a href="portal-chat" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Tenant Portal</a>
+      <a href="admin-home" class="px-3 py-2 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg">Admin Panel</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button class="relative p-2 text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span></button>
+      <div class="flex items-center gap-2"><div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">SC</div><span class="text-sm font-medium hidden sm:inline">Sarah Chen</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="flex pt-16">
+  <!-- Admin Sidebar -->
+  <aside class="w-56 bg-slate-800 text-slate-300 min-h-screen fixed left-0 top-16 overflow-y-auto pb-8">
+    <nav class="p-3 space-y-1 text-sm">
+      <a href="admin-home" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">dashboard</span>Dashboard</a>
+      <a href="admin-articles" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">article</span>Articles</a>
+      <a href="admin-article-edit" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">edit_note</span>Article Editor</a>
+      <a href="admin-documents" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">folder_open</span>Documents</a>
+      <a href="admin-ai-config" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">smart_toy</span>AI Config</a>
+      <a href="admin-analytics" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-slate-700 text-white font-medium"><span class="material-symbols-outlined text-lg">analytics</span>Analytics</a>
+      <a href="admin-settings" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">settings</span>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-56 flex-1 p-6 min-h-screen">
+    <div class="flex justify-between items-center mb-6">
+      <div><h1 class="text-2xl font-extrabold">Analytics</h1><p class="text-slate-500 text-sm">AI assistant usage, article performance, and knowledge gaps</p></div>
+      <div class="flex gap-2">
+        <select class="px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500">
+          <option>Last 7 days</option>
+          <option selected>Last 30 days</option>
+          <option>Last 60 days</option>
+          <option>Last 90 days</option>
+        </select>
+        <button class="bg-white border border-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 flex items-center gap-1"><span class="material-symbols-outlined text-lg">download</span> Export</button>
+      </div>
+    </div>
+
+    <!-- AI Performance KPIs -->
+    <div class="grid grid-cols-2 lg:grid-cols-5 gap-4 mb-6">
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <div class="text-xs text-slate-500 uppercase font-semibold mb-1">Total Conversations</div>
+        <div class="text-2xl font-extrabold">1,342</div>
+        <div class="text-xs text-green-600 font-medium">+18% vs last period</div>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <div class="text-xs text-slate-500 uppercase font-semibold mb-1">Avg / Day</div>
+        <div class="text-2xl font-extrabold">22</div>
+        <div class="text-xs text-slate-500">Peak: 38 (Mon Mar 2)</div>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <div class="text-xs text-slate-500 uppercase font-semibold mb-1">Satisfaction</div>
+        <div class="text-2xl font-extrabold text-green-600">94%</div>
+        <div class="text-xs text-green-600 font-medium">+2% vs last period</div>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <div class="text-xs text-slate-500 uppercase font-semibold mb-1">Self-Resolved</div>
+        <div class="text-2xl font-extrabold">89%</div>
+        <div class="text-xs text-slate-500">No escalation needed</div>
+      </div>
+      <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+        <div class="text-xs text-slate-500 uppercase font-semibold mb-1">Avg Response</div>
+        <div class="text-2xl font-extrabold">1.2<span class="text-sm text-slate-400 font-normal">s</span></div>
+        <div class="text-xs text-green-600 font-medium">-0.3s vs last period</div>
+      </div>
+    </div>
+
+    <!-- Conversations Per Day Chart -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 mb-6">
+      <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-teal-600 text-lg">show_chart</span> Conversations Per Day (Last 60 Days)</h3>
+      <div class="h-48 flex items-end gap-1">
+        <!-- Simulated bar chart -->
+        <div class="flex-1 flex items-end gap-px">
+          <div class="flex-1 bg-teal-200 rounded-t" style="height:45%"></div>
+          <div class="flex-1 bg-teal-200 rounded-t" style="height:52%"></div>
+          <div class="flex-1 bg-teal-200 rounded-t" style="height:38%"></div>
+          <div class="flex-1 bg-teal-200 rounded-t" style="height:60%"></div>
+          <div class="flex-1 bg-teal-200 rounded-t" style="height:55%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:20%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:15%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:65%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:58%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:48%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:72%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:68%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:22%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:18%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:55%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:82%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:60%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:50%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:95%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:25%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:19%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:62%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:58%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:45%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:52%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:48%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:20%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:16%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:55%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:60%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:78%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:65%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:52%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:22%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:17%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:70%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:75%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:58%"></div>
+          <div class="flex-1 bg-teal-300 rounded-t" style="height:62%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:85%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:24%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:20%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:72%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:80%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:68%"></div>
+          <div class="flex-1 bg-teal-500 rounded-t" style="height:100%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:75%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:28%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:22%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:78%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:72%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:65%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:70%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:68%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:25%"></div>
+          <div class="flex-1 bg-teal-100 rounded-t" style="height:20%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:62%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:70%"></div>
+          <div class="flex-1 bg-teal-400 rounded-t" style="height:58%"></div>
+          <div class="flex-1 bg-teal-500 rounded-t" style="height:88%"></div>
+        </div>
+      </div>
+      <div class="flex justify-between text-xs text-slate-400 mt-2">
+        <span>Feb 1</span><span>Feb 15</span><span>Mar 1</span><span>Mar 15</span><span>Apr 1</span>
+      </div>
+    </div>
+
+    <!-- Peak Hours Heatmap -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 mb-6">
+      <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-teal-600 text-lg">schedule</span> Peak Usage Hours</h3>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs">
+          <thead>
+            <tr>
+              <th class="px-2 py-1 text-left text-slate-500 font-medium w-16"></th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">6am</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">7am</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">8am</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">9am</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">10am</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">11am</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">12pm</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">1pm</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">2pm</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">3pm</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">4pm</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">5pm</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">6pm</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">7pm</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">8pm</th>
+              <th class="px-1 py-1 text-center text-slate-500 font-medium">9pm</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="px-2 py-1 font-medium text-slate-600">Mon</td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-600"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-700"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-600"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-600"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-600"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td></tr>
+            <tr><td class="px-2 py-1 font-medium text-slate-600">Tue</td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-600"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td></tr>
+            <tr><td class="px-2 py-1 font-medium text-slate-600">Wed</td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td></tr>
+            <tr><td class="px-2 py-1 font-medium text-slate-600">Thu</td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-600"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td></tr>
+            <tr><td class="px-2 py-1 font-medium text-slate-600">Fri</td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-500"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-400"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td></tr>
+            <tr><td class="px-2 py-1 font-medium text-slate-600">Sat</td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-300"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-slate-50"></div></td></tr>
+            <tr><td class="px-2 py-1 font-medium text-slate-600">Sun</td><td class="px-1 py-1"><div class="h-6 rounded bg-slate-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-200"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-100"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-teal-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-slate-50"></div></td><td class="px-1 py-1"><div class="h-6 rounded bg-slate-50"></div></td></tr>
+          </tbody>
+        </table>
+        <div class="flex items-center gap-4 mt-3 text-xs text-slate-500">
+          <span>Activity level:</span>
+          <div class="flex items-center gap-1"><div class="w-4 h-4 rounded bg-teal-50"></div> Low</div>
+          <div class="flex items-center gap-1"><div class="w-4 h-4 rounded bg-teal-200"></div> Moderate</div>
+          <div class="flex items-center gap-1"><div class="w-4 h-4 rounded bg-teal-400"></div> High</div>
+          <div class="flex items-center gap-1"><div class="w-4 h-4 rounded bg-teal-700"></div> Peak</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+      <!-- Most Viewed Articles -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+        <div class="p-5 border-b border-slate-200"><h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-teal-600 text-lg">visibility</span> Most Viewed Articles</h3></div>
+        <div class="divide-y divide-slate-100">
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">1</span><span class="text-sm">How to Submit a Maintenance Request</span></div><div class="text-sm font-medium">2,847</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">2</span><span class="text-sm">Rent Payment Methods & Deadlines</span></div><div class="text-sm font-medium">2,103</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">3</span><span class="text-sm">Parking Rules & Vehicle Registration</span></div><div class="text-sm font-medium">1,876</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">4</span><span class="text-sm">Pet Policy &mdash; Complete Guide</span></div><div class="text-sm font-medium">1,654</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">5</span><span class="text-sm">How to Renew Your Lease</span></div><div class="text-sm font-medium">1,492</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">6</span><span class="text-sm">Guest & Visitor Policies</span></div><div class="text-sm font-medium">1,287</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">7</span><span class="text-sm">Move-Out Procedures & Deposit Return</span></div><div class="text-sm font-medium">1,134</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">8</span><span class="text-sm">Setting Up Your Tenant Portal</span></div><div class="text-sm font-medium">1,021</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">9</span><span class="text-sm">New Resident Welcome Guide</span></div><div class="text-sm font-medium">987</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-2"><span class="text-teal-600 font-bold w-5 text-center">10</span><span class="text-sm">Emergency Maintenance Procedures</span></div><div class="text-sm font-medium">945</div></div>
+        </div>
+      </div>
+
+      <!-- Most Referenced Documents by AI -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+        <div class="p-5 border-b border-slate-200"><h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-teal-600 text-lg">smart_toy</span> Most Referenced by AI</h3></div>
+        <div class="divide-y divide-slate-100">
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-red-500 text-lg">picture_as_pdf</span><div><div class="text-sm font-medium">Standard Lease Agreement</div><div class="text-xs text-slate-500">PDF &bull; Lease & Policies</div></div></div><div class="text-sm font-medium">487 refs</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-red-500 text-lg">picture_as_pdf</span><div><div class="text-sm font-medium">Emergency Procedures Guide</div><div class="text-xs text-slate-500">PDF &bull; Maintenance</div></div></div><div class="text-sm font-medium">312 refs</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-red-500 text-lg">picture_as_pdf</span><div><div class="text-sm font-medium">Pet Policy Addendum</div><div class="text-xs text-slate-500">PDF &bull; Lease & Policies</div></div></div><div class="text-sm font-medium">256 refs</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-red-500 text-lg">picture_as_pdf</span><div><div class="text-sm font-medium">Pool & Spa Rules</div><div class="text-xs text-slate-500">PDF &bull; Community Rules</div></div></div><div class="text-sm font-medium">198 refs</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-blue-500 text-lg">description</span><div><div class="text-sm font-medium">Parking Policy</div><div class="text-xs text-slate-500">Word &bull; Community Rules</div></div></div><div class="text-sm font-medium">167 refs</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-red-500 text-lg">picture_as_pdf</span><div><div class="text-sm font-medium">Move-In Checklist</div><div class="text-xs text-slate-500">PDF &bull; Getting Started</div></div></div><div class="text-sm font-medium">134 refs</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-red-500 text-lg">picture_as_pdf</span><div><div class="text-sm font-medium">Maintenance SOP Manual</div><div class="text-xs text-slate-500">PDF &bull; Staff Only</div></div></div><div class="text-sm font-medium">98 refs</div></div>
+          <div class="flex items-center justify-between px-5 py-3"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-red-500 text-lg">picture_as_pdf</span><div><div class="text-sm font-medium">Rent Collection Procedures</div><div class="text-xs text-slate-500">PDF &bull; Staff Only</div></div></div><div class="text-sm font-medium">76 refs</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Knowledge Gaps Report -->
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 mb-6">
+      <div class="p-5 border-b border-slate-200 flex justify-between items-center">
+        <h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-red-500 text-lg">report</span> Knowledge Gaps Report</h3>
+        <span class="bg-red-100 text-red-700 text-xs px-2.5 py-1 rounded-full font-medium">8 unanswered themes</span>
+      </div>
+      <table class="w-full text-sm">
+        <thead class="bg-slate-50 border-b border-slate-200">
+          <tr>
+            <th class="px-5 py-3 text-left font-semibold text-slate-600">Question Theme</th>
+            <th class="px-5 py-3 text-left font-semibold text-slate-600">Example Question</th>
+            <th class="px-5 py-3 text-right font-semibold text-slate-600">Frequency</th>
+            <th class="px-5 py-3 text-left font-semibold text-slate-600">Category</th>
+            <th class="px-5 py-3 text-center font-semibold text-slate-600">Action</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100">
+          <tr class="hover:bg-slate-50">
+            <td class="px-5 py-3 font-medium">EV Charging</td>
+            <td class="px-5 py-3 text-slate-500">"Is there EV charging available?"</td>
+            <td class="px-5 py-3 text-right font-medium">12</td>
+            <td class="px-5 py-3"><span class="bg-purple-100 text-purple-700 text-xs px-2 py-0.5 rounded-full">Amenities</span></td>
+            <td class="px-5 py-3 text-center"><a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-3 py-1 rounded text-xs font-medium">Create Article</a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-5 py-3 font-medium">Package Delivery</td>
+            <td class="px-5 py-3 text-slate-500">"Where is the package locker?"</td>
+            <td class="px-5 py-3 text-right font-medium">11</td>
+            <td class="px-5 py-3"><span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full">Getting Started</span></td>
+            <td class="px-5 py-3 text-center"><a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-3 py-1 rounded text-xs font-medium">Create Article</a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-5 py-3 font-medium">Wall Painting</td>
+            <td class="px-5 py-3 text-slate-500">"Can I paint my walls?"</td>
+            <td class="px-5 py-3 text-right font-medium">9</td>
+            <td class="px-5 py-3"><span class="bg-indigo-100 text-indigo-700 text-xs px-2 py-0.5 rounded-full">Lease & Policies</span></td>
+            <td class="px-5 py-3 text-center"><a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-3 py-1 rounded text-xs font-medium">Create Article</a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-5 py-3 font-medium">Smart Home Devices</td>
+            <td class="px-5 py-3 text-slate-500">"Can I install a Ring doorbell?"</td>
+            <td class="px-5 py-3 text-right font-medium">7</td>
+            <td class="px-5 py-3"><span class="bg-indigo-100 text-indigo-700 text-xs px-2 py-0.5 rounded-full">Lease & Policies</span></td>
+            <td class="px-5 py-3 text-center"><a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-3 py-1 rounded text-xs font-medium">Create Article</a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-5 py-3 font-medium">Gym Equipment</td>
+            <td class="px-5 py-3 text-slate-500">"Does the gym have free weights?"</td>
+            <td class="px-5 py-3 text-right font-medium">6</td>
+            <td class="px-5 py-3"><span class="bg-purple-100 text-purple-700 text-xs px-2 py-0.5 rounded-full">Amenities</span></td>
+            <td class="px-5 py-3 text-center"><a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-3 py-1 rounded text-xs font-medium">Create Article</a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-5 py-3 font-medium">Weekend Move-In</td>
+            <td class="px-5 py-3 text-slate-500">"Can I move in on weekends?"</td>
+            <td class="px-5 py-3 text-right font-medium">5</td>
+            <td class="px-5 py-3"><span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full">Getting Started</span></td>
+            <td class="px-5 py-3 text-center"><a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-3 py-1 rounded text-xs font-medium">Create Article</a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-5 py-3 font-medium">Elevator Booking</td>
+            <td class="px-5 py-3 text-slate-500">"How do I reserve the elevator?"</td>
+            <td class="px-5 py-3 text-right font-medium">4</td>
+            <td class="px-5 py-3"><span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full">Getting Started</span></td>
+            <td class="px-5 py-3 text-center"><a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-3 py-1 rounded text-xs font-medium">Create Article</a></td>
+          </tr>
+          <tr class="hover:bg-slate-50">
+            <td class="px-5 py-3 font-medium">Key Return</td>
+            <td class="px-5 py-3 text-slate-500">"Where do I return keys at move-out?"</td>
+            <td class="px-5 py-3 text-right font-medium">3</td>
+            <td class="px-5 py-3"><span class="bg-indigo-100 text-indigo-700 text-xs px-2 py-0.5 rounded-full">Lease & Policies</span></td>
+            <td class="px-5 py-3 text-center"><a href="admin-article-edit" class="bg-teal-600 hover:bg-teal-700 text-white px-3 py-1 rounded text-xs font-medium">Create Article</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+</body></html>

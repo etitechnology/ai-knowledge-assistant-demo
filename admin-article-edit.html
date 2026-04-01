@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edit Article | Pacific Property Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-white border-b border-slate-200 shadow-sm fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 bg-teal-600 rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl" style="font-variation-settings:'FILL' 1;">apartment</span></div>
+      <span class="font-bold text-lg tracking-tight text-slate-800">Pacific Property Management</span>
+    </div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">FAQ & Assistant</a>
+      <a href="portal-knowledge" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Knowledge Base</a>
+      <a href="portal-chat" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Tenant Portal</a>
+      <a href="admin-home" class="px-3 py-2 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg">Admin Panel</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button class="relative p-2 text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span></button>
+      <div class="flex items-center gap-2"><div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">SC</div><span class="text-sm font-medium hidden sm:inline">Sarah Chen</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="flex pt-16">
+  <!-- Admin Sidebar -->
+  <aside class="w-56 bg-slate-800 text-slate-300 min-h-screen fixed left-0 top-16 overflow-y-auto pb-8">
+    <nav class="p-3 space-y-1 text-sm">
+      <a href="admin-home" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">dashboard</span>Dashboard</a>
+      <a href="admin-articles" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">article</span>Articles</a>
+      <a href="admin-article-edit" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-slate-700 text-white font-medium"><span class="material-symbols-outlined text-lg">edit_note</span>Article Editor</a>
+      <a href="admin-documents" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">folder_open</span>Documents</a>
+      <a href="admin-ai-config" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">smart_toy</span>AI Config</a>
+      <a href="admin-analytics" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">analytics</span>Analytics</a>
+      <a href="admin-settings" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">settings</span>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-56 flex-1 p-6 min-h-screen">
+    <!-- Breadcrumb & Actions -->
+    <div class="flex justify-between items-center mb-6">
+      <div class="flex items-center gap-2 text-sm text-slate-500">
+        <a href="admin-articles" class="hover:text-teal-600">Articles</a>
+        <span class="material-symbols-outlined text-xs">chevron_right</span>
+        <span class="text-slate-700 font-medium">Editing: How to Submit a Maintenance Request</span>
+      </div>
+      <div class="flex gap-2">
+        <button class="bg-white border border-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 flex items-center gap-1"><span class="material-symbols-outlined text-lg">visibility</span> Preview</button>
+        <button class="bg-white border border-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 flex items-center gap-1"><span class="material-symbols-outlined text-lg">save</span> Save Draft</button>
+        <button class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1"><span class="material-symbols-outlined text-lg">publish</span> Publish</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+      <!-- Editor Area -->
+      <div class="lg:col-span-3 space-y-6">
+        <!-- Title -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <label class="block text-sm font-medium text-slate-700 mb-2">Article Title</label>
+          <input type="text" value="How to Submit a Maintenance Request" class="w-full px-4 py-3 rounded-lg border border-slate-300 text-lg font-semibold focus:ring-2 focus:ring-teal-500 focus:border-teal-500"/>
+        </div>
+
+        <!-- Meta Row -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <div class="grid grid-cols-3 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-2">Category</label>
+              <select class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500">
+                <option>Getting Started</option>
+                <option selected>Maintenance & Repairs</option>
+                <option>Lease & Policies</option>
+                <option>Payments & Billing</option>
+                <option>Community Rules</option>
+                <option>Forms & Documents</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-2">Tags</label>
+              <div class="flex flex-wrap gap-1.5 px-3 py-2 rounded-lg border border-slate-300 min-h-[38px] items-center">
+                <span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full flex items-center gap-1">maintenance <button class="hover:text-teal-900">&times;</button></span>
+                <span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full flex items-center gap-1">repairs <button class="hover:text-teal-900">&times;</button></span>
+                <span class="bg-teal-100 text-teal-700 text-xs px-2 py-0.5 rounded-full flex items-center gap-1">portal <button class="hover:text-teal-900">&times;</button></span>
+                <input type="text" placeholder="Add tag..." class="text-xs border-0 outline-none flex-1 min-w-[60px] p-0 focus:ring-0"/>
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-2">Access Level</label>
+              <div class="space-y-2 pt-1">
+                <label class="flex items-center gap-2 text-sm"><input type="radio" name="access" checked class="text-teal-600 focus:ring-teal-500"/> <span>Public</span></label>
+                <label class="flex items-center gap-2 text-sm"><input type="radio" name="access" class="text-teal-600 focus:ring-teal-500"/> <span>Clients Only</span></label>
+                <label class="flex items-center gap-2 text-sm"><input type="radio" name="access" class="text-teal-600 focus:ring-teal-500"/> <span>Staff Only</span></label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rich Text Editor -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+          <!-- Toolbar -->
+          <div class="border-b border-slate-200 px-4 py-2 flex flex-wrap items-center gap-1 bg-slate-50">
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Bold"><span class="material-symbols-outlined text-lg">format_bold</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Italic"><span class="material-symbols-outlined text-lg">format_italic</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Underline"><span class="material-symbols-outlined text-lg">format_underlined</span></button>
+            <span class="w-px h-5 bg-slate-300 mx-1"></span>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Heading 1"><span class="text-sm font-bold">H1</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Heading 2"><span class="text-sm font-bold">H2</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Heading 3"><span class="text-sm font-bold">H3</span></button>
+            <span class="w-px h-5 bg-slate-300 mx-1"></span>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Bullet List"><span class="material-symbols-outlined text-lg">format_list_bulleted</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Numbered List"><span class="material-symbols-outlined text-lg">format_list_numbered</span></button>
+            <span class="w-px h-5 bg-slate-300 mx-1"></span>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Link"><span class="material-symbols-outlined text-lg">link</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Image"><span class="material-symbols-outlined text-lg">image</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Table"><span class="material-symbols-outlined text-lg">table</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Code Block"><span class="material-symbols-outlined text-lg">code</span></button>
+            <span class="w-px h-5 bg-slate-300 mx-1"></span>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Info Callout"><span class="material-symbols-outlined text-lg">info</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Warning Callout"><span class="material-symbols-outlined text-lg">warning</span></button>
+            <span class="w-px h-5 bg-slate-300 mx-1"></span>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Undo"><span class="material-symbols-outlined text-lg">undo</span></button>
+            <button class="p-1.5 rounded hover:bg-slate-200 text-slate-600" title="Redo"><span class="material-symbols-outlined text-lg">redo</span></button>
+          </div>
+
+          <!-- Editor Content -->
+          <div class="p-8 prose prose-slate max-w-none min-h-[600px]" contenteditable="true">
+            <h2 class="text-xl font-bold text-slate-800 mb-3">1. Accessing the Maintenance Portal</h2>
+            <p class="text-slate-600 mb-4">Log into your tenant portal at the Pacific Property Management website. From the dashboard, click <strong>"Maintenance"</strong> in the left navigation menu. You'll see a list of your existing requests and a button to create a new one.</p>
+            <div class="bg-teal-50 border border-teal-200 rounded-lg p-4 mb-6 flex items-start gap-3">
+              <span class="material-symbols-outlined text-teal-600 mt-0.5">lightbulb</span>
+              <div class="text-sm text-teal-800"><strong>Tip:</strong> You can also submit requests via the Pacific Property mobile app. Download it from the App Store or Google Play and sign in with your portal credentials.</div>
+            </div>
+
+            <h2 class="text-xl font-bold text-slate-800 mb-3">2. Creating a New Request</h2>
+            <p class="text-slate-600 mb-4">Click the <strong>"New Maintenance Request"</strong> button. You'll need to fill in the following information:</p>
+            <ol class="list-decimal pl-6 text-slate-600 mb-4 space-y-2">
+              <li><strong>Issue Title</strong> &mdash; Provide a brief summary of the problem (e.g., "Leaking kitchen faucet")</li>
+              <li><strong>Category</strong> &mdash; Select from: Plumbing, Electrical, HVAC, Appliance, Structural, Pest Control, or Other</li>
+              <li><strong>Location</strong> &mdash; Specify which room or area of your unit is affected</li>
+              <li><strong>Description</strong> &mdash; Provide a detailed explanation of the problem, including when it started and any relevant details</li>
+              <li><strong>Priority</strong> &mdash; Choose from Low, Medium, High, or Emergency (see priority guide below)</li>
+            </ol>
+
+            <h2 class="text-xl font-bold text-slate-800 mb-3">3. Adding Photos & Supporting Details</h2>
+            <p class="text-slate-600 mb-4">Photos significantly speed up the repair process. You can upload up to <strong>5 images</strong> (JPEG or PNG, max 10MB each). Take clear, well-lit photos showing:</p>
+            <ul class="list-disc pl-6 text-slate-600 mb-4 space-y-1">
+              <li>The specific issue (leak, crack, broken component)</li>
+              <li>The surrounding area for context</li>
+              <li>Any model numbers on appliances if relevant</li>
+              <li>Water damage spread or other progressive issues</li>
+            </ul>
+
+            <h2 class="text-xl font-bold text-slate-800 mb-3">4. Understanding Priority Levels</h2>
+            <table class="w-full text-sm border border-slate-200 rounded-lg overflow-hidden mb-6">
+              <thead class="bg-slate-50"><tr><th class="px-4 py-2 text-left font-semibold">Priority</th><th class="px-4 py-2 text-left font-semibold">When to Use</th><th class="px-4 py-2 text-left font-semibold">Response Time</th></tr></thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr><td class="px-4 py-2">Low</td><td class="px-4 py-2 text-slate-600">Cosmetic issues, minor inconveniences</td><td class="px-4 py-2 text-slate-600">5-7 business days</td></tr>
+                <tr><td class="px-4 py-2">Medium</td><td class="px-4 py-2 text-slate-600">Non-emergency functional issues</td><td class="px-4 py-2 text-slate-600">2-4 business days</td></tr>
+                <tr><td class="px-4 py-2">High</td><td class="px-4 py-2 text-slate-600">Appliance failures, no hot water, HVAC</td><td class="px-4 py-2 text-slate-600">24-48 hours</td></tr>
+                <tr><td class="px-4 py-2 font-semibold text-red-700">Emergency</td><td class="px-4 py-2 text-slate-600">Flooding, gas leaks, fire, security</td><td class="px-4 py-2 text-slate-600">Call (714) 555-0199</td></tr>
+              </tbody>
+            </table>
+
+            <div class="bg-red-50 border border-red-200 rounded-lg p-4 mb-6 flex items-start gap-3">
+              <span class="material-symbols-outlined text-red-600 mt-0.5">emergency</span>
+              <div class="text-sm text-red-800"><strong>Important:</strong> For true emergencies (active flooding, gas leaks, fire damage, no electricity, sewage backup), do NOT use the portal. Call our 24/7 emergency line at <strong>(714) 555-0199</strong> immediately.</div>
+            </div>
+
+            <h2 class="text-xl font-bold text-slate-800 mb-3">5. After You Submit</h2>
+            <p class="text-slate-600 mb-4">Once submitted, here&rsquo;s what happens next:</p>
+            <ol class="list-decimal pl-6 text-slate-600 mb-4 space-y-2">
+              <li>You receive a <strong>confirmation email</strong> with your request number within minutes</li>
+              <li>Our maintenance team <strong>reviews and assigns</strong> a technician (you&rsquo;ll be notified)</li>
+              <li>The technician <strong>contacts you</strong> to schedule access to your unit if needed</li>
+              <li>After repair, you receive a <strong>completion notification</strong> and can rate the service</li>
+            </ol>
+
+            <h2 class="text-xl font-bold text-slate-800 mb-3">6. Tracking Your Request</h2>
+            <p class="text-slate-600 mb-4">Track all your requests under <strong>Maintenance &gt; My Requests</strong>. Each request shows its current status: Submitted, Assigned, Scheduled, In Progress, or Completed.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Sidebar -->
+      <div class="space-y-6">
+        <!-- Status -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+          <h3 class="font-bold text-sm mb-3">Status</h3>
+          <div class="flex items-center gap-2 mb-3">
+            <span class="bg-green-100 text-green-700 text-xs px-2.5 py-1 rounded-full font-medium">Published</span>
+            <span class="text-xs text-slate-500">since Mar 28, 2026</span>
+          </div>
+          <div class="space-y-2 text-sm text-slate-600">
+            <div class="flex justify-between"><span class="text-slate-500">Views</span><span class="font-medium">2,847</span></div>
+            <div class="flex justify-between"><span class="text-slate-500">Helpfulness</span><span class="font-medium text-green-600">95%</span></div>
+            <div class="flex justify-between"><span class="text-slate-500">AI References</span><span class="font-medium">342</span></div>
+          </div>
+        </div>
+
+        <!-- Version History -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+          <div class="p-5 border-b border-slate-100"><h3 class="font-bold text-sm">Version History</h3></div>
+          <div class="divide-y divide-slate-100">
+            <div class="p-4 bg-teal-50 border-l-2 border-teal-600">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-medium text-teal-800">v3.2 (Current)</span>
+                <span class="text-xs text-slate-500">Mar 28</span>
+              </div>
+              <div class="text-xs text-slate-500 mt-1">Sarah Chen &mdash; Updated priority table</div>
+            </div>
+            <div class="p-4">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-medium">v3.1</span>
+                <span class="text-xs text-slate-500">Mar 15</span>
+              </div>
+              <div class="text-xs text-slate-500 mt-1">Marcus Williams &mdash; Added mobile app tip</div>
+            </div>
+            <div class="p-4">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-medium">v3.0</span>
+                <span class="text-xs text-slate-500">Feb 20</span>
+              </div>
+              <div class="text-xs text-slate-500 mt-1">Lisa Park &mdash; Major rewrite for new portal</div>
+            </div>
+            <div class="p-4">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-medium">v2.1</span>
+                <span class="text-xs text-slate-500">Jan 10</span>
+              </div>
+              <div class="text-xs text-slate-500 mt-1">Marcus Williams &mdash; Added photo guidelines</div>
+            </div>
+            <div class="p-4">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-medium">v2.0</span>
+                <span class="text-xs text-slate-500">Oct 5, 2025</span>
+              </div>
+              <div class="text-xs text-slate-500 mt-1">Sarah Chen &mdash; Updated for 2026 policies</div>
+            </div>
+            <div class="p-4">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-medium">v1.0</span>
+                <span class="text-xs text-slate-500">Jan 15, 2025</span>
+              </div>
+              <div class="text-xs text-slate-500 mt-1">Marcus Williams &mdash; Initial version</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SEO / Slug -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+          <h3 class="font-bold text-sm mb-3">URL Slug</h3>
+          <input type="text" value="how-to-submit-maintenance-request" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm text-slate-600 focus:ring-2 focus:ring-teal-500"/>
+        </div>
+
+        <!-- Related Articles -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+          <h3 class="font-bold text-sm mb-3">Related Articles</h3>
+          <div class="space-y-2 text-sm">
+            <div class="flex items-center justify-between bg-slate-50 px-3 py-2 rounded-lg">
+              <span class="text-teal-700">Emergency Maintenance</span>
+              <button class="text-slate-400 hover:text-red-600"><span class="material-symbols-outlined text-sm">close</span></button>
+            </div>
+            <div class="flex items-center justify-between bg-slate-50 px-3 py-2 rounded-lg">
+              <span class="text-teal-700">Repair Timelines</span>
+              <button class="text-slate-400 hover:text-red-600"><span class="material-symbols-outlined text-sm">close</span></button>
+            </div>
+            <div class="flex items-center justify-between bg-slate-50 px-3 py-2 rounded-lg">
+              <span class="text-teal-700">Tenant Responsibilities</span>
+              <button class="text-slate-400 hover:text-red-600"><span class="material-symbols-outlined text-sm">close</span></button>
+            </div>
+            <button class="w-full text-center text-sm text-teal-600 hover:text-teal-700 font-medium py-1">+ Add Related Article</button>
+          </div>
+        </div>
+
+        <!-- Danger Zone -->
+        <div class="bg-white rounded-xl shadow-sm border border-red-200 p-5">
+          <h3 class="font-bold text-sm text-red-700 mb-3">Danger Zone</h3>
+          <div class="space-y-2">
+            <button class="w-full text-left text-sm text-slate-600 hover:text-yellow-700 px-3 py-2 rounded-lg hover:bg-yellow-50 flex items-center gap-2"><span class="material-symbols-outlined text-lg">archive</span> Archive Article</button>
+            <button class="w-full text-left text-sm text-slate-600 hover:text-red-700 px-3 py-2 rounded-lg hover:bg-red-50 flex items-center gap-2"><span class="material-symbols-outlined text-lg">delete</span> Delete Article</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

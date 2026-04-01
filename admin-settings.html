@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/png" href="/ETI_icon.png"/>
+<link rel="apple-touch-icon" href="/ETI_icon.png"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings | Pacific Property Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+<style>body{font-family:'Inter',system-ui,sans-serif;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- Top Nav -->
+<nav class="bg-white border-b border-slate-200 shadow-sm fixed top-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6"><div class="flex justify-between items-center h-16">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 bg-teal-600 rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl" style="font-variation-settings:'FILL' 1;">apartment</span></div>
+      <span class="font-bold text-lg tracking-tight text-slate-800">Pacific Property Management</span>
+    </div>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="./" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">FAQ & Assistant</a>
+      <a href="portal-knowledge" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Knowledge Base</a>
+      <a href="portal-chat" class="px-3 py-2 text-sm font-medium text-slate-600 hover:text-teal-700 hover:bg-teal-50 rounded-lg">Tenant Portal</a>
+      <a href="admin-home" class="px-3 py-2 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg">Admin Panel</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <button class="relative p-2 text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span></button>
+      <div class="flex items-center gap-2"><div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">SC</div><span class="text-sm font-medium hidden sm:inline">Sarah Chen</span></div>
+    </div>
+  </div></div>
+</nav>
+
+<div class="flex pt-16">
+  <!-- Admin Sidebar -->
+  <aside class="w-56 bg-slate-800 text-slate-300 min-h-screen fixed left-0 top-16 overflow-y-auto pb-8">
+    <nav class="p-3 space-y-1 text-sm">
+      <a href="admin-home" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">dashboard</span>Dashboard</a>
+      <a href="admin-articles" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">article</span>Articles</a>
+      <a href="admin-article-edit" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">edit_note</span>Article Editor</a>
+      <a href="admin-documents" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">folder_open</span>Documents</a>
+      <a href="admin-ai-config" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">smart_toy</span>AI Config</a>
+      <a href="admin-analytics" class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-700 hover:text-white"><span class="material-symbols-outlined text-lg">analytics</span>Analytics</a>
+      <a href="admin-settings" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-slate-700 text-white font-medium"><span class="material-symbols-outlined text-lg">settings</span>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-56 flex-1 p-6 min-h-screen">
+    <div class="flex justify-between items-center mb-6">
+      <div><h1 class="text-2xl font-extrabold">Settings</h1><p class="text-slate-500 text-sm">Configure chat widget, notifications, access, and integrations</p></div>
+      <button class="bg-teal-600 hover:bg-teal-700 text-white px-4 py-2 rounded-lg text-sm font-medium flex items-center gap-1"><span class="material-symbols-outlined text-lg">save</span> Save All Changes</button>
+    </div>
+
+    <div class="space-y-6">
+      <!-- Chat Widget Appearance -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-teal-600">chat_bubble</span> Chat Widget Appearance</h3>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Primary Color</label>
+              <div class="flex items-center gap-3">
+                <input type="color" value="#0d9488" class="w-10 h-10 rounded border border-slate-300 cursor-pointer"/>
+                <input type="text" value="#0d9488" class="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-sm"/>
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Widget Position</label>
+              <div class="flex gap-2">
+                <label class="flex-1 flex items-center justify-center gap-2 px-3 py-2 rounded-lg border border-slate-300 cursor-pointer hover:bg-slate-50 text-sm"><input type="radio" name="position" class="text-teal-600"/> Bottom Left</label>
+                <label class="flex-1 flex items-center justify-center gap-2 px-3 py-2 rounded-lg border-2 border-teal-600 bg-teal-50 cursor-pointer text-sm font-medium text-teal-700"><input type="radio" name="position" checked class="text-teal-600"/> Bottom Right</label>
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Welcome Message</label>
+              <textarea rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500">Hi! Need help? Ask me about maintenance, payments, lease questions, and more.</textarea>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Widget Icon</label>
+              <div class="flex gap-2">
+                <button class="p-3 border-2 border-teal-600 bg-teal-50 rounded-lg"><span class="material-symbols-outlined text-teal-600">chat</span></button>
+                <button class="p-3 border border-slate-300 rounded-lg hover:bg-slate-50"><span class="material-symbols-outlined text-slate-600">smart_toy</span></button>
+                <button class="p-3 border border-slate-300 rounded-lg hover:bg-slate-50"><span class="material-symbols-outlined text-slate-600">support_agent</span></button>
+                <button class="p-3 border border-slate-300 rounded-lg hover:bg-slate-50"><span class="material-symbols-outlined text-slate-600">help</span></button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between">
+              <div><div class="text-sm font-medium">Show on All Pages</div><div class="text-xs text-slate-500">Display the chat widget across the entire site</div></div>
+              <label class="relative inline-flex items-center cursor-pointer"><input type="checkbox" checked class="sr-only peer"/><div class="w-11 h-6 bg-slate-200 peer-focus:ring-2 peer-focus:ring-teal-500 rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-teal-600"></div></label>
+            </div>
+          </div>
+          <!-- Widget Preview -->
+          <div class="bg-slate-100 rounded-xl p-6 flex items-end justify-end">
+            <div class="w-80">
+              <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden mb-3">
+                <div class="bg-teal-600 text-white px-4 py-3 flex items-center gap-2"><span class="material-symbols-outlined text-lg">smart_toy</span><span class="font-semibold text-sm">Pacific Assistant</span><span class="w-2 h-2 bg-green-400 rounded-full"></span></div>
+                <div class="p-4 bg-slate-50">
+                  <div class="flex gap-2">
+                    <div class="w-7 h-7 bg-teal-600 rounded-full flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-white text-sm">smart_toy</span></div>
+                    <div class="bg-white rounded-xl rounded-tl-sm px-3 py-2 text-sm shadow-sm border border-slate-100">Hi! Need help? Ask me about maintenance, payments, lease questions, and more.</div>
+                  </div>
+                </div>
+                <div class="p-3 border-t border-slate-200">
+                  <div class="flex gap-2">
+                    <input type="text" placeholder="Ask a question..." class="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-xs"/>
+                    <button class="bg-teal-600 text-white p-2 rounded-lg"><span class="material-symbols-outlined text-sm">send</span></button>
+                  </div>
+                </div>
+              </div>
+              <div class="flex justify-end">
+                <div class="w-12 h-12 bg-teal-600 rounded-full shadow-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl">chat</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Notifications -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-teal-600">notifications</span> Notifications</h3>
+        <div class="space-y-4">
+          <div class="flex items-center justify-between py-2">
+            <div><div class="text-sm font-medium">Email on Unanswered Questions</div><div class="text-xs text-slate-500">Get notified when the AI can&rsquo;t answer a tenant&rsquo;s question</div></div>
+            <label class="relative inline-flex items-center cursor-pointer"><input type="checkbox" checked class="sr-only peer"/><div class="w-11 h-6 bg-slate-200 peer-focus:ring-2 peer-focus:ring-teal-500 rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-teal-600"></div></label>
+          </div>
+          <div class="flex items-center justify-between py-2">
+            <div><div class="text-sm font-medium">Daily Digest Email</div><div class="text-xs text-slate-500">Summary of conversations, gaps, and feedback at 8:00 AM</div></div>
+            <label class="relative inline-flex items-center cursor-pointer"><input type="checkbox" checked class="sr-only peer"/><div class="w-11 h-6 bg-slate-200 peer-focus:ring-2 peer-focus:ring-teal-500 rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-teal-600"></div></label>
+          </div>
+          <div class="flex items-center justify-between py-2">
+            <div><div class="text-sm font-medium">Escalation Alerts</div><div class="text-xs text-slate-500">Instant notification when AI escalates to staff</div></div>
+            <label class="relative inline-flex items-center cursor-pointer"><input type="checkbox" checked class="sr-only peer"/><div class="w-11 h-6 bg-slate-200 peer-focus:ring-2 peer-focus:ring-teal-500 rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-teal-600"></div></label>
+          </div>
+          <div class="flex items-center justify-between py-2">
+            <div><div class="text-sm font-medium">Negative Feedback Alerts</div><div class="text-xs text-slate-500">Notify when articles receive negative helpfulness votes</div></div>
+            <label class="relative inline-flex items-center cursor-pointer"><input type="checkbox" class="sr-only peer"/><div class="w-11 h-6 bg-slate-200 peer-focus:ring-2 peer-focus:ring-teal-500 rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-teal-600"></div></label>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Notification Email</label>
+            <input type="email" value="sarah.chen@pacificproperty.com" class="w-full max-w-sm px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500"/>
+          </div>
+        </div>
+      </div>
+
+      <!-- User Access -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="font-bold flex items-center gap-2"><span class="material-symbols-outlined text-teal-600">group</span> Staff Access</h3>
+          <button class="text-sm text-teal-600 hover:text-teal-700 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-lg">add</span> Invite User</button>
+        </div>
+        <table class="w-full text-sm">
+          <thead class="bg-slate-50 border-b border-slate-200">
+            <tr>
+              <th class="px-4 py-3 text-left font-semibold text-slate-600">Name</th>
+              <th class="px-4 py-3 text-left font-semibold text-slate-600">Email</th>
+              <th class="px-4 py-3 text-left font-semibold text-slate-600">Role</th>
+              <th class="px-4 py-3 text-left font-semibold text-slate-600">Last Active</th>
+              <th class="px-4 py-3 text-center font-semibold text-slate-600">Actions</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 bg-teal-600 rounded-full flex items-center justify-center text-white text-xs font-bold">SC</div>
+                  <span class="font-medium">Sarah Chen</span>
+                </div>
+              </td>
+              <td class="px-4 py-3 text-slate-500">sarah.chen@pacificproperty.com</td>
+              <td class="px-4 py-3"><span class="bg-red-100 text-red-700 text-xs px-2 py-0.5 rounded-full font-medium">Admin</span></td>
+              <td class="px-4 py-3 text-slate-500">Just now</td>
+              <td class="px-4 py-3 text-center"><button class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center text-white text-xs font-bold">MW</div>
+                  <span class="font-medium">Marcus Williams</span>
+                </div>
+              </td>
+              <td class="px-4 py-3 text-slate-500">marcus.w@pacificproperty.com</td>
+              <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 text-xs px-2 py-0.5 rounded-full font-medium">Editor</span></td>
+              <td class="px-4 py-3 text-slate-500">Today, 9:15 AM</td>
+              <td class="px-4 py-3 text-center"><button class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center text-white text-xs font-bold">LP</div>
+                  <span class="font-medium">Lisa Park</span>
+                </div>
+              </td>
+              <td class="px-4 py-3 text-slate-500">lisa.p@pacificproperty.com</td>
+              <td class="px-4 py-3"><span class="bg-blue-100 text-blue-700 text-xs px-2 py-0.5 rounded-full font-medium">Editor</span></td>
+              <td class="px-4 py-3 text-slate-500">Yesterday, 3:42 PM</td>
+              <td class="px-4 py-3 text-center"><button class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></button></td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="px-4 py-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 bg-orange-600 rounded-full flex items-center justify-center text-white text-xs font-bold">JR</div>
+                  <span class="font-medium">James Rodriguez</span>
+                </div>
+              </td>
+              <td class="px-4 py-3 text-slate-500">james.r@pacificproperty.com</td>
+              <td class="px-4 py-3"><span class="bg-red-100 text-red-700 text-xs px-2 py-0.5 rounded-full font-medium">Admin</span></td>
+              <td class="px-4 py-3 text-slate-500">Yesterday, 11:20 AM</td>
+              <td class="px-4 py-3 text-center"><button class="text-slate-400 hover:text-teal-600"><span class="material-symbols-outlined text-lg">edit</span></button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Data Retention & API -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-teal-600">storage</span> Data Retention</h3>
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Conversation History</label>
+              <select class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500">
+                <option>30 days</option>
+                <option>60 days</option>
+                <option selected>90 days</option>
+                <option>180 days</option>
+                <option>1 year</option>
+                <option>Forever</option>
+              </select>
+              <p class="text-xs text-slate-500 mt-1">Conversations older than 90 days are automatically deleted</p>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Analytics Data</label>
+              <select class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500">
+                <option>90 days</option>
+                <option>180 days</option>
+                <option selected>1 year</option>
+                <option>Forever</option>
+              </select>
+            </div>
+            <div class="flex items-center justify-between pt-2">
+              <div><div class="text-sm font-medium">Anonymize Data After Retention</div><div class="text-xs text-slate-500">Remove tenant identifiers from expired conversations</div></div>
+              <label class="relative inline-flex items-center cursor-pointer"><input type="checkbox" checked class="sr-only peer"/><div class="w-11 h-6 bg-slate-200 peer-focus:ring-2 peer-focus:ring-teal-500 rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-teal-600"></div></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-teal-600">api</span> API & Integrations</h3>
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">API Key</label>
+              <div class="flex gap-2">
+                <input type="password" value="pk_live_xxxxxxxxxxxxxxxxxxxx" class="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono"/>
+                <button class="bg-white border border-slate-200 text-slate-700 px-3 py-2 rounded-lg text-sm hover:bg-slate-100"><span class="material-symbols-outlined text-lg">content_copy</span></button>
+                <button class="bg-white border border-slate-200 text-slate-700 px-3 py-2 rounded-lg text-sm hover:bg-slate-100"><span class="material-symbols-outlined text-lg">refresh</span></button>
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Webhook URL</label>
+              <input type="url" placeholder="https://your-app.com/webhook" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500"/>
+              <p class="text-xs text-slate-500 mt-1">Receive real-time events for escalations and new conversations</p>
+            </div>
+            <div class="border-t border-slate-200 pt-3">
+              <label class="block text-sm font-medium text-slate-700 mb-2">Connected Services</label>
+              <div class="space-y-2">
+                <div class="flex items-center justify-between bg-green-50 px-3 py-2 rounded-lg border border-green-200">
+                  <div class="flex items-center gap-2"><span class="w-2 h-2 bg-green-500 rounded-full"></span><span class="text-sm font-medium">Slack</span><span class="text-xs text-slate-500">#property-support</span></div>
+                  <button class="text-xs text-red-600 hover:underline">Disconnect</button>
+                </div>
+                <div class="flex items-center justify-between bg-green-50 px-3 py-2 rounded-lg border border-green-200">
+                  <div class="flex items-center gap-2"><span class="w-2 h-2 bg-green-500 rounded-full"></span><span class="text-sm font-medium">Email (Zoho Mail)</span><span class="text-xs text-slate-500">support@pacificproperty.com</span></div>
+                  <button class="text-xs text-red-600 hover:underline">Disconnect</button>
+                </div>
+                <button class="text-sm text-teal-600 hover:text-teal-700 font-medium flex items-center gap-1"><span class="material-symbols-outlined text-lg">add</span> Add Integration</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Branding -->
+      <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+        <h3 class="font-bold mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-teal-600">palette</span> Branding</h3>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Logo</label>
+            <div class="border-2 border-dashed border-slate-300 rounded-lg p-6 text-center hover:border-teal-400 cursor-pointer">
+              <div class="w-16 h-16 bg-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-2"><span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings:'FILL' 1;">apartment</span></div>
+              <p class="text-xs text-slate-500">Click to upload new logo</p>
+              <p class="text-xs text-slate-400">PNG, SVG (max 2MB)</p>
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Company Name</label>
+            <input type="text" value="Pacific Property Management" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm mb-4"/>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Support Email</label>
+            <input type="email" value="info@pacificproperty.com" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm mb-4"/>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Support Phone</label>
+            <input type="tel" value="(714) 555-0100" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm"/>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 mb-2">Footer Text</label>
+            <textarea rows="3" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:ring-2 focus:ring-teal-500">Pacific Property Management. Managing 200+ residential units across 12 properties in Orange County, CA.</textarea>
+            <label class="block text-sm font-medium text-slate-700 mb-2 mt-4">Custom CSS (Advanced)</label>
+            <textarea rows="3" placeholder="/* Add custom styles */" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm font-mono focus:ring-2 focus:ring-teal-500"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>
